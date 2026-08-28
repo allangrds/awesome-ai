@@ -162,6 +162,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Segundo cérebro auto-organizável para Obsidian + Claude Code.
 - [godogen](https://github.com/htdt/godogen): Desenvolvimento autônomo de jogos (Godot/Bevy/Babylon.js) com Claude Code e Codex.
 - [cursor/plugins](https://github.com/cursor/plugins): Especificação e plugins oficiais do editor Cursor.
+- [skills.sh](https://skills.sh): Diretório aberto de agent skills, onde é possível descobrir e instalar capacidades reutilizáveis para diversos coding agents.
 
 ### Coding Agents
 
