@@ -226,6 +226,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 ### LLM Infrastructure
 
+- [OpenRouter](https://openrouter.ai/): Gateway unificado com um único endpoint e API compatível com OpenAI para acessar centenas de LLMs de diferentes provedores.
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute): Gateway de IA gratuito: um endpoint para 350+ provedores e 1200+ modelos.
 - [airllm](https://github.com/lyogavin/airllm): Inferência de LLMs de 70B em uma única GPU de 4GB.
 - [Modular](https://github.com/modular/modular): Plataforma Modular (MAX & Mojo) para rodar modelos de IA.
