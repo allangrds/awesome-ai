@@ -7,16 +7,18 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Repositories](#repositories)
 - [Articles](#articles)
 - [Guides](#guides)
+  - [Audio](#audio)
+  - [ChatGPT](#chatgpt)
   - [LLM](#llm)
+  - [Prompt Engineering](#prompt-engineering)
 - [Models](#models)
   - [Tiny Language Models](#tiny-language-models)
 - [Others](#others)
+  - [Midjourney](#midjourney)
 - [Tools](#tools)
   - [AI Agent Frameworks](#ai-agent-frameworks)
-  - [Audio](#audio)
   - [Books](#books)
   - [Chatbot](#chatbot)
-  - [Claude Code Skills](#claude-code-skills)
   - [Coding Agents](#coding-agents)
   - [Copywriting](#copywriting)
   - [Document analysis](#document-analysis)
@@ -32,12 +34,25 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
   - [Text to audio](#text-to-audio)
   - [Video](#video)
   - [Video generator](#video-generator)
+- [Agents](#agents)
+  - [Skills](#skills)
+    - [Game Development](#game-development)
+    - [Design](#design)
+  - [Claude Code](#claude-code)
+    - [Skills](#skills-1)
+      - [Game Development](#game-development-1)
+      - [Security](#security)
+  - [Cursor](#cursor)
+    - [Skills](#skills-2)
+  - [Copilot](#copilot)
+    - [Skills](#skills-3)
 
 
 ## Repositories
 
 - [Context Engineering Template](https://github.com/coleam00/context-engineering-intro) A comprehensive template for getting started with Context Engineering - the discipline of engineering context for AI coding assistants so they have the information necessary to get the job done end to end
 - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): Coleção de system prompts e modelos usados por ferramentas de IA como Claude Code, Cursor, Devin AI, Cluely e outras.
+- [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts): Todas as partes do system prompt do Claude Code, descrições das ferramentas nativas e prompts de sub-agentes.
 - [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): Um único arquivo CLAUDE.md para melhorar o comportamento do Claude Code, baseado em observações de Andrej Karpathy.
 - [agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — um formato simples e aberto para guiar agentes de código.
 
@@ -112,7 +127,6 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [n8n](https://github.com/n8n-io/n8n): Plataforma de automação de workflows fair-code com capacidades nativas de IA.
 - [open-design](https://github.com/nexu-io/open-design): Plugin de design local-first, alternativa open-source ao Claude Design, com harness para DeepSeek.
 - [orca](https://github.com/stablyai/orca): ADE (Agent Development Environment) para rodar uma frota de agentes de código em paralelo.
-- [career-ops](https://github.com/santifer/career-ops): Busca de emprego open-source com IA: varre portais de vagas e avalia anúncios em relatórios estruturados.
 - [CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Sandbox instantâneo, concorrente, seguro e leve para agentes de IA.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp): Servidor MCP (Model Context Protocol) do Playwright para automação de browser por agentes de IA.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Chrome DevTools como servidor MCP para agentes de código.
@@ -135,51 +149,6 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Poe](https://poe.com/): GPT 4 and Claude
 - [Vercel AI Chatbot](https://github.com/vercel/chatbot): Chatbot de IA completo e hackeável em Next.js, construído pela Vercel.
 
-### Claude Code Skills
-
-- [exposure-audit](https://github.com/charlie947/exposure-audit): Skill do Claude que audita sua própria configuração e aponta chaves de API expostas.
-- [life-automation-skills](https://github.com/charlie947/life-automation-skills): 12 skills de agente Claude + um setup inicial para automatizar a administração da semana de trabalho.
-- [show-me](https://github.com/charlie947/show-me): Skill do Claude que mostra a resposta em vez de apenas descrevê-la.
-- [agent-harness-starter](https://github.com/charlie947/agent-harness-starter): Scaffold para montar um agent harness no Claude Code ou Cowork.
-- [social-media-skills](https://github.com/charlie947/social-media-skills): Skills de IA para o Claude criar e distribuir conteúdo de redes sociais com voz unificada.
-- [ai-second-brain](https://github.com/charlie947/ai-second-brain): Constrói um "segundo cérebro" de IA pesquisável a partir do histórico do ChatGPT, Claude e pesquisas.
-- [caveman](https://github.com/JuliusBrussee/caveman): Skill do Claude Code que reduz 65% dos tokens usados, falando de forma simplificada.
-- [archify](https://github.com/tt-a1i/archify): Skill de agente para diagramas bonitos e verificáveis de arquitetura, workflow, sequência e fluxo de dados.
-- [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Memória persistente para o Claude Code e outros agentes de CLI, guardada como markdown em um vault do Obsidian.
-- [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach): Ensina o usuário uma nova skill ou conceito ao longo de várias sessões, usando o diretório atual como workspace de ensino com estado.
-- [tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd): Test-driven development com ciclo red-green-refactor, construindo features ou corrigindo bugs uma fatia vertical por vez.
-- [code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review): Revisão do diff em dois eixos (padrões de código + fidelidade ao spec original), rodando sub-agentes em paralelo.
-- [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs): Loop disciplinado de diagnóstico para bugs difíceis: reproduzir → minimizar → hipotetizar → instrumentar → corrigir → teste de regressão.
-- [research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research): Investiga uma pergunta contra fontes primárias confiáveis e registra os achados como Markdown citado no repositório.
-- [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff): Compacta a conversa atual em um documento de handoff para outro agente continuar o trabalho.
-- [wizard](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard): Gera um wizard interativo em bash que guia um humano por passos que só ele pode executar (credenciais, infra, dashboards de terceiros).
-- [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents): Guia para escrever documentos voltados a agentes: skills, AGENTS.md/CLAUDE.md e qualquer doc referenciado por ponteiro.
-- [agent-skills](https://github.com/addyosmani/agent-skills): Skills de engenharia de nível produção para agentes de código de IA.
-- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos, com 49 agentes de IA e 72 skills de workflow.
-- [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts): Todas as partes do system prompt do Claude Code, descrições das ferramentas nativas e prompts de sub-agentes.
-- [superpowers](https://github.com/obra/superpowers): Framework de skills agênticas e metodologia de desenvolvimento de software.
-- [claude-code-best-practices](https://github.com/awattar/claude-code-best-practices): Boas práticas e exemplos de uso do Claude Code, a IA terminal-native da Anthropic.
-- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Toolkit open-source de AEO & GEO (Generative Engine Optimization) para auditar conteúdo.
-- [awesome-copilot](https://github.com/github/awesome-copilot): Instruções, agentes e skills contribuídos pela comunidade para aproveitar melhor o GitHub Copilot.
-- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): Arquivos de configuração que melhoram a experiência do editor Cursor AI com regras e comportamentos customizados.
-- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Coleção de arquivos DESIGN.md de sistemas de design de marcas populares, para guiar agentes de código.
-- [design.md](https://github.com/google-labs-code/design.md): Especificação de formato para descrever uma identidade visual para agentes de código.
-- [spec-kit](https://github.com/github/spec-kit): Toolkit para começar com Spec-Driven Development, workflow comum ao trabalhar com agentes de código de IA.
-- [ponytail](https://github.com/DietrichGebert/ponytail): Skill que faz o agente de IA pensar como o dev sênior mais preguiçoso da sala.
-- [free-claude-code](https://github.com/Alishahryar1/free-claude-code): Usa Claude Code, Codex e outros de graça via terminal/IDE.
-- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 163 skills validadas para transformar qualquer agente em um "cientista de IA".
-- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Diretório oficial da Anthropic de plugins de qualidade para o Claude Code.
-- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Coleção com 1000+ skills de agente compatíveis com Claude Code e outros.
-- [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 skills de cibersegurança estruturadas para agentes de IA.
-- [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Transforma qualquer PDF de livro técnico em uma skill do Claude Code.
-- [ai-job-search](https://github.com/MadsLorentzen/ai-job-search): Framework de busca de emprego construído sobre o Claude Code.
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd): Skill que impede o agente de enrolar antes de dar a resposta.
-- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2): Engine e biblioteca de prompts industrial para GPT-Image2.
-- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Segundo cérebro auto-organizável para Obsidian + Claude Code.
-- [godogen](https://github.com/htdt/godogen): Desenvolvimento autônomo de jogos (Godot/Bevy/Babylon.js) com Claude Code e Codex.
-- [cursor/plugins](https://github.com/cursor/plugins): Especificação e plugins oficiais do editor Cursor.
-- [skills.sh](https://skills.sh): Diretório aberto de agent skills, onde é possível descobrir e instalar capacidades reutilizáveis para diversos coding agents.
-
 ### Coding Agents
 
 - [Claude Code](https://github.com/anthropics/claude-code): Agente de codificação agêntico que roda no terminal.
@@ -193,6 +162,8 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Copy.ai](https://www.copy.ai/)
 - [Jasper.ai](https://www.jasper.ai/)
 - [Jenni](https://jenni.ai/): Write blogs & articles faster with the help of AI. Discover and write about relevant research. Fanfiction or the next Tolkein? Jenni can help. Write your next compelling speech in less time.
+- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Toolkit open-source de AEO & GEO (Generative Engine Optimization) para auditar conteúdo.
+- [social-media-skills](https://github.com/charlie947/social-media-skills): Skills de IA para o Claude criar e distribuir conteúdo de redes sociais com voz unificada.
 
 ### Document analysis
 
@@ -216,6 +187,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Lexica](https://lexica.art/): The Stable Diffusion search engine
 - [Comfy Pixelization](https://github.com/filipemeneses/comfy_pixelization): Node do ComfyUI para pixelizar imagens com IA.
 - [ComfyUI-PixelArt-Detector](https://github.com/dimtoneff/ComfyUI-PixelArt-Detector): Gera, reduz escala e restaura imagens de pixel art usando SDXL/Stable Diffusion.
+- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2): Engine e biblioteca de prompts industrial para GPT-Image2.
 
 ### Knowledge & Memory
 
@@ -223,6 +195,9 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [open-notebook](https://github.com/lfnovo/open-notebook): Implementação open source do Notebook LM, com mais flexibilidade.
 - [OpenViking](https://github.com/volcengine/OpenViking): Banco de contexto auto-evolutivo para agentes de IA (memória, RAG, skills).
 - [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory): Hub de memória para agentes de IA, transformando conversas e código em ativos reutilizáveis.
+- [ai-second-brain](https://github.com/charlie947/ai-second-brain): Constrói um "segundo cérebro" de IA pesquisável a partir do histórico do ChatGPT, Claude e pesquisas.
+- [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Memória persistente para o Claude Code e outros agentes de CLI, guardada como markdown em um vault do Obsidian.
+- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Segundo cérebro auto-organizável para Obsidian + Claude Code.
 
 ### LLM Infrastructure
 
@@ -248,12 +223,15 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Timely](https://timelyapp.com/): Say hello to automatic time tracking Timely automates company time tracking, so you and your team can focus on the work that matters
 - [Notion.ai](https://www.notion.so/help/guides/using-notion-ai)
 - [PostHog](https://github.com/PostHog/posthog): Plataforma líder para produtos autoguiados, com observabilidade de IA, analytics e mais.
+- [career-ops](https://github.com/santifer/career-ops): Busca de emprego open-source com IA: varre portais de vagas e avalia anúncios em relatórios estruturados.
+- [ai-job-search](https://github.com/MadsLorentzen/ai-job-search): Framework de busca de emprego construído sobre o Claude Code.
 
 ### Research
 
 - [**Typeset**](https://typeset.io/?utm_source=Ads&utm_medium=Twitter&utm_campaign=Follow): Highlight confusing text, math, and tables to get a simple explanation; Ask follow-up questions and get instant answers; A new way to search and find relevant papers without specifying keywords
 - [**Scite**](https://scite.ai/): Ask a question, get an answer backed by real researchFind sources for claims made by language models like ChatGPTFind expert analyses and opinions on any topicFind if research has been supported or contrastedFind appropriate references and data when writing papersFind highly supported researchers in Parkinson's diseaseFind Key Opinion Leaders researching Bevacizumab
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Transforma qualquer código em um grafo de conhecimento interativo que você pode explorar e pesquisar.
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 163 skills validadas para transformar qualquer agente em um "cientista de IA".
 
 ### Task performer
 
@@ -276,3 +254,69 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Hyperframes](https://github.com/heygen-com/hyperframes): Escreva HTML, renderize vídeo — feito para agentes de IA.
 - [OpenMontage](https://github.com/calesthio/OpenMontage): Primeiro sistema open-source de produção de vídeo agêntica do mundo.
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): Gera vídeos curtos em alta definição com IA a partir de um tema ou palavra-chave.
+
+## Agents
+
+### Skills
+
+- [agent-skills](https://github.com/addyosmani/agent-skills): Skills de engenharia de nível produção para agentes de código de IA.
+- [superpowers](https://github.com/obra/superpowers): Framework de skills agênticas e metodologia de desenvolvimento de software.
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd): Skill que impede o agente de enrolar antes de dar a resposta.
+- [ponytail](https://github.com/DietrichGebert/ponytail): Skill que faz o agente de IA pensar como o dev sênior mais preguiçoso da sala.
+- [spec-kit](https://github.com/github/spec-kit): Toolkit para começar com Spec-Driven Development, workflow comum ao trabalhar com agentes de código de IA.
+- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Coleção com 1000+ skills de agente compatíveis com Claude Code e outros.
+- [skills.sh](https://skills.sh): Diretório aberto de agent skills, onde é possível descobrir e instalar capacidades reutilizáveis para diversos coding agents.
+- [archify](https://github.com/tt-a1i/archify): Skill de agente para diagramas bonitos e verificáveis de arquitetura, workflow, sequência e fluxo de dados.
+
+#### Game Development
+
+- [godogen](https://github.com/htdt/godogen): Desenvolvimento autônomo de jogos (Godot/Bevy/Babylon.js) com Claude Code e Codex.
+- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/): 68 skills de desenvolvimento de jogos para agentes de IA, com carregamento automático conforme a engine (Godot, Unity, Unreal etc.) e a tarefa.
+
+#### Design
+
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Coleção de arquivos DESIGN.md de sistemas de design de marcas populares, para guiar agentes de código.
+- [design.md](https://github.com/google-labs-code/design.md): Especificação de formato para descrever uma identidade visual para agentes de código.
+
+### Claude Code
+
+#### Skills
+
+- [life-automation-skills](https://github.com/charlie947/life-automation-skills): 12 skills de agente Claude + um setup inicial para automatizar a administração da semana de trabalho.
+- [show-me](https://github.com/charlie947/show-me): Skill do Claude que mostra a resposta em vez de apenas descrevê-la.
+- [agent-harness-starter](https://github.com/charlie947/agent-harness-starter): Scaffold para montar um agent harness no Claude Code ou Cowork.
+- [caveman](https://github.com/JuliusBrussee/caveman): Skill do Claude Code que reduz 65% dos tokens usados, falando de forma simplificada.
+- [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach): Ensina o usuário uma nova skill ou conceito ao longo de várias sessões, usando o diretório atual como workspace de ensino com estado.
+- [tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd): Test-driven development com ciclo red-green-refactor, construindo features ou corrigindo bugs uma fatia vertical por vez.
+- [code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review): Revisão do diff em dois eixos (padrões de código + fidelidade ao spec original), rodando sub-agentes em paralelo.
+- [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs): Loop disciplinado de diagnóstico para bugs difíceis: reproduzir → minimizar → hipotetizar → instrumentar → corrigir → teste de regressão.
+- [research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research): Investiga uma pergunta contra fontes primárias confiáveis e registra os achados como Markdown citado no repositório.
+- [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff): Compacta a conversa atual em um documento de handoff para outro agente continuar o trabalho.
+- [wizard](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard): Gera um wizard interativo em bash que guia um humano por passos que só ele pode executar (credenciais, infra, dashboards de terceiros).
+- [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents): Guia para escrever documentos voltados a agentes: skills, AGENTS.md/CLAUDE.md e qualquer doc referenciado por ponteiro.
+- [claude-code-best-practices](https://github.com/awattar/claude-code-best-practices): Boas práticas e exemplos de uso do Claude Code, a IA terminal-native da Anthropic.
+- [free-claude-code](https://github.com/Alishahryar1/free-claude-code): Usa Claude Code, Codex e outros de graça via terminal/IDE.
+- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Diretório oficial da Anthropic de plugins de qualidade para o Claude Code.
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Transforma qualquer PDF de livro técnico em uma skill do Claude Code.
+
+##### Game Development
+
+- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos, com 49 agentes de IA e 72 skills de workflow.
+
+##### Security
+
+- [exposure-audit](https://github.com/charlie947/exposure-audit): Skill do Claude que audita sua própria configuração e aponta chaves de API expostas.
+- [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 skills de cibersegurança estruturadas para agentes de IA.
+
+### Cursor
+
+#### Skills
+
+- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): Arquivos de configuração que melhoram a experiência do editor Cursor AI com regras e comportamentos customizados.
+- [cursor/plugins](https://github.com/cursor/plugins): Especificação e plugins oficiais do editor Cursor.
+
+### Copilot
+
+#### Skills
+
+- [awesome-copilot](https://github.com/github/awesome-copilot): Instruções, agentes e skills contribuídos pela comunidade para aproveitar melhor o GitHub Copilot.
