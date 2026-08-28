@@ -9,6 +9,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Guides](#guides)
   - [LLM](#llm)
 - [Models](#models)
+  - [Tiny Language Models](#tiny-language-models)
 - [Others](#others)
 - [Tools](#tools)
   - [AI Agent Frameworks](#ai-agent-frameworks)
@@ -80,6 +81,21 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 ## Models
 
 - [CivitAI](https://civitai.com/): Civitai is a platform that makes it easy for people to share and discover resources for creating AI art. Our users can upload and share custom models that they've trained using their own data, or browse and download models created by other users. These models can then be used with AI art software to generate unique works of art.
+
+### Tiny Language Models
+
+- [nanoGPT](https://github.com/karpathy/nanoGPT): O repositório mais simples e rápido para treinar/ajustar GPTs de porte pequeno a médio.
+- [BitNet](https://github.com/microsoft/BitNet): Framework oficial de inferência para LLMs de 1-bit, o extremo da compressão de modelos.
+- [Qwen3](https://github.com/QwenLM/Qwen3): Série de modelos da Alibaba Cloud, com variantes tiny de 0.6B e 1.7B parâmetros.
+- [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V): MLLM "de bolso" para entendimento ultra-eficiente de imagem e vídeo no seu celular.
+- [llama2.c](https://github.com/karpathy/llama2.c): Inferência do Llama 2 em um único arquivo de C puro, popular para treinar modelos minúsculos do zero.
+- [MiniCPM](https://github.com/OpenBMB/MiniCPM): MiniCPM5-1B — um LLM on-device de 1B parâmetros, pequeno mas poderoso, estado da arte.
+- [moondream](https://github.com/m87-labs/moondream): Modelo de visão e linguagem (VLM) minúsculo.
+- [TinyLlama](https://github.com/jzhang38/TinyLlama): Projeto aberto para pré-treinar um Llama de 1.1B em 3 trilhões de tokens.
+- [Gemma](https://github.com/google-deepmind/gemma): Biblioteca dos modelos abertos Gemma, do Google DeepMind, com variantes pequenas.
+- [PhiCookBook](https://github.com/microsoft/PhiCookBook): Guia para a família Phi de SLMs (Small Language Models) da Microsoft.
+- [SmolLM](https://github.com/huggingface/smollm): Tudo sobre a família de modelos SmolLM e SmolVLM, da Hugging Face.
+- [MobileLLM](https://github.com/facebookresearch/MobileLLM): Otimização de modelos de linguagem com menos de 1 bilhão de parâmetros para uso on-device.
 
 
 ## Others
