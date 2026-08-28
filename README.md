@@ -37,6 +37,8 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 - [Context Engineering Template](https://github.com/coleam00/context-engineering-intro) A comprehensive template for getting started with Context Engineering - the discipline of engineering context for AI coding assistants so they have the information necessary to get the job done end to end
 - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): Coleção de system prompts e modelos usados por ferramentas de IA como Claude Code, Cursor, Devin AI, Cluely e outras.
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): Um único arquivo CLAUDE.md para melhorar o comportamento do Claude Code, baseado em observações de Andrej Karpathy.
+- [agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — um formato simples e aberto para guiar agentes de código.
 
 
 ## Articles
@@ -128,12 +130,17 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [caveman](https://github.com/JuliusBrussee/caveman): Skill do Claude Code que reduz 65% dos tokens usados, falando de forma simplificada.
 - [archify](https://github.com/tt-a1i/archify): Skill de agente para diagramas bonitos e verificáveis de arquitetura, workflow, sequência e fluxo de dados.
 - [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Memória persistente para o Claude Code e outros agentes de CLI, guardada como markdown em um vault do Obsidian.
-- [skills](https://github.com/mattpocock/skills): Skills para agentes de código de IA, direto do diretório `.agents` pessoal do autor.
+- [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach): Ensina o usuário uma nova skill ou conceito ao longo de várias sessões, usando o diretório atual como workspace de ensino com estado.
+- [tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd): Test-driven development com ciclo red-green-refactor, construindo features ou corrigindo bugs uma fatia vertical por vez.
+- [code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review): Revisão do diff em dois eixos (padrões de código + fidelidade ao spec original), rodando sub-agentes em paralelo.
+- [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs): Loop disciplinado de diagnóstico para bugs difíceis: reproduzir → minimizar → hipotetizar → instrumentar → corrigir → teste de regressão.
+- [research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research): Investiga uma pergunta contra fontes primárias confiáveis e registra os achados como Markdown citado no repositório.
+- [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff): Compacta a conversa atual em um documento de handoff para outro agente continuar o trabalho.
+- [wizard](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard): Gera um wizard interativo em bash que guia um humano por passos que só ele pode executar (credenciais, infra, dashboards de terceiros).
+- [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents): Guia para escrever documentos voltados a agentes: skills, AGENTS.md/CLAUDE.md e qualquer doc referenciado por ponteiro.
 - [agent-skills](https://github.com/addyosmani/agent-skills): Skills de engenharia de nível produção para agentes de código de IA.
-- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): Um único arquivo CLAUDE.md para melhorar o comportamento do Claude Code, baseado em observações de Andrej Karpathy.
 - [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos, com 49 agentes de IA e 72 skills de workflow.
 - [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts): Todas as partes do system prompt do Claude Code, descrições das ferramentas nativas e prompts de sub-agentes.
-- [agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — um formato simples e aberto para guiar agentes de código.
 - [superpowers](https://github.com/obra/superpowers): Framework de skills agênticas e metodologia de desenvolvimento de software.
 - [claude-code-best-practices](https://github.com/awattar/claude-code-best-practices): Boas práticas e exemplos de uso do Claude Code, a IA terminal-native da Anthropic.
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Toolkit open-source de AEO & GEO (Generative Engine Optimization) para auditar conteúdo.
