@@ -1,6 +1,6 @@
 # Awesome AI [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://makeapullrequest.com)
 
-Repository of AI tools, tutorials, videos, and articles focused on generative AI, AI agents, and prompt engineering. A great resource for automating tasks, improving processes, and exploring the potential of AI in real-world applications and projects.s, tutorials and articlesfor automating tasks and improving processes. A great resource for exploring AI possibilities in applications and projects.
+Repository of AI tools, tutorials, videos, and articles focused on generative AI, AI agents, and prompt engineering. A great resource for automating tasks, improving processes, and exploring the potential of AI in real-world applications and projects.
 
 ## Summary
 
@@ -51,10 +51,10 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 ## Repositories
 
 - [Context Engineering Template](https://github.com/coleam00/context-engineering-intro) A comprehensive template for getting started with Context Engineering - the discipline of engineering context for AI coding assistants so they have the information necessary to get the job done end to end
-- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): Coleção de system prompts e modelos usados por ferramentas de IA como Claude Code, Cursor, Devin AI, Cluely e outras.
-- [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts): Todas as partes do system prompt do Claude Code, descrições das ferramentas nativas e prompts de sub-agentes.
-- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): Um único arquivo CLAUDE.md para melhorar o comportamento do Claude Code, baseado em observações de Andrej Karpathy.
-- [agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — um formato simples e aberto para guiar agentes de código.
+- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): Collection of system prompts and models used by AI tools like Claude Code, Cursor, Devin AI, Cluely, and others.
+- [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts): All parts of the Claude Code system prompt, native tool descriptions, and sub-agent prompts.
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): A single CLAUDE.md file to improve Claude Code's behavior, based on observations by Andrej Karpathy.
+- [agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — a simple, open format for guiding coding agents.
 
 
 ## Articles
@@ -85,9 +85,9 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 ### LLM
 
-- [llm-course](https://github.com/mlabonne/llm-course): Curso para entrar no mundo dos Large Language Models (LLMs), com roadmaps e notebooks Colab.
-- [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners): Curso de 12 semanas / 24 aulas de IA para todos.
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Aprenda, construa e leve engenharia de IA para produção.
+- [llm-course](https://github.com/mlabonne/llm-course): Course to enter the world of Large Language Models (LLMs), with roadmaps and Colab notebooks.
+- [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners): 12-week, 24-lesson AI course for everyone.
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn, build, and ship AI engineering to production.
 
 ### Prompt Engineering
 
@@ -99,18 +99,18 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 ### Tiny Language Models
 
-- [nanoGPT](https://github.com/karpathy/nanoGPT): O repositório mais simples e rápido para treinar/ajustar GPTs de porte pequeno a médio.
-- [BitNet](https://github.com/microsoft/BitNet): Framework oficial de inferência para LLMs de 1-bit, o extremo da compressão de modelos.
-- [Qwen3](https://github.com/QwenLM/Qwen3): Série de modelos da Alibaba Cloud, com variantes tiny de 0.6B e 1.7B parâmetros.
-- [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V): MLLM "de bolso" para entendimento ultra-eficiente de imagem e vídeo no seu celular.
-- [llama2.c](https://github.com/karpathy/llama2.c): Inferência do Llama 2 em um único arquivo de C puro, popular para treinar modelos minúsculos do zero.
-- [MiniCPM](https://github.com/OpenBMB/MiniCPM): MiniCPM5-1B — um LLM on-device de 1B parâmetros, pequeno mas poderoso, estado da arte.
-- [moondream](https://github.com/m87-labs/moondream): Modelo de visão e linguagem (VLM) minúsculo.
-- [TinyLlama](https://github.com/jzhang38/TinyLlama): Projeto aberto para pré-treinar um Llama de 1.1B em 3 trilhões de tokens.
-- [Gemma](https://github.com/google-deepmind/gemma): Biblioteca dos modelos abertos Gemma, do Google DeepMind, com variantes pequenas.
-- [PhiCookBook](https://github.com/microsoft/PhiCookBook): Guia para a família Phi de SLMs (Small Language Models) da Microsoft.
-- [SmolLM](https://github.com/huggingface/smollm): Tudo sobre a família de modelos SmolLM e SmolVLM, da Hugging Face.
-- [MobileLLM](https://github.com/facebookresearch/MobileLLM): Otimização de modelos de linguagem com menos de 1 bilhão de parâmetros para uso on-device.
+- [nanoGPT](https://github.com/karpathy/nanoGPT): The simplest, fastest repository for training/fine-tuning small-to-medium sized GPTs.
+- [BitNet](https://github.com/microsoft/BitNet): Official inference framework for 1-bit LLMs, the extreme of model compression.
+- [Qwen3](https://github.com/QwenLM/Qwen3): Alibaba Cloud's model series, with tiny variants of 0.6B and 1.7B parameters.
+- [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V): "Pocket" MLLM for ultra-efficient image and video understanding on your phone.
+- [llama2.c](https://github.com/karpathy/llama2.c): Llama 2 inference in a single pure C file, popular for training tiny models from scratch.
+- [MiniCPM](https://github.com/OpenBMB/MiniCPM): MiniCPM5-1B — an on-device LLM with 1B parameters, small but powerful, state of the art.
+- [moondream](https://github.com/m87-labs/moondream): Tiny vision-language model (VLM).
+- [TinyLlama](https://github.com/jzhang38/TinyLlama): Open project to pretrain a 1.1B Llama on 3 trillion tokens.
+- [Gemma](https://github.com/google-deepmind/gemma): Library of Google DeepMind's open Gemma models, with small variants.
+- [PhiCookBook](https://github.com/microsoft/PhiCookBook): Guide to Microsoft's Phi family of SLMs (Small Language Models).
+- [SmolLM](https://github.com/huggingface/smollm): Everything about Hugging Face's SmolLM and SmolVLM model family.
+- [MobileLLM](https://github.com/facebookresearch/MobileLLM): Optimization of language models with fewer than 1 billion parameters for on-device use.
 
 
 ## Others
@@ -123,19 +123,19 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 ### AI Agent Frameworks
 
-- [dify](https://github.com/langgenius/dify): Construa workflows agênticos e pipelines de RAG com suporte a diversos modelos e ferramentas de IA.
-- [n8n](https://github.com/n8n-io/n8n): Plataforma de automação de workflows fair-code com capacidades nativas de IA.
-- [open-design](https://github.com/nexu-io/open-design): Plugin de design local-first, alternativa open-source ao Claude Design, com harness para DeepSeek.
-- [orca](https://github.com/stablyai/orca): ADE (Agent Development Environment) para rodar uma frota de agentes de código em paralelo.
-- [CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Sandbox instantâneo, concorrente, seguro e leve para agentes de IA.
-- [Playwright MCP](https://github.com/microsoft/playwright-mcp): Servidor MCP (Model Context Protocol) do Playwright para automação de browser por agentes de IA.
-- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Chrome DevTools como servidor MCP para agentes de código.
-- [openhuman](https://github.com/tinyhumansai/openhuman): "Superinteligência" pessoal de IA com memória local e orquestração de agentes.
-- [browser-harness](https://github.com/browser-use/browser-harness): Harness auto-corretivo que permite a LLMs completar tarefas em um browser.
-- [ego-lite](https://github.com/citrolabs/ego-lite): O browser mais rápido para agentes de IA rodarem automação.
-- [livekit/agents](https://github.com/livekit/agents): Framework para construir agentes de voz de IA em tempo real.
-- [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): Plataforma full-stack de AI red teaming para proteger ecossistemas de IA.
-- [munder-difflin](https://github.com/chaitanyagiri/munder-difflin): Harness local de multi-agentes.
+- [dify](https://github.com/langgenius/dify): Build agentic workflows and RAG pipelines with support for various AI models and tools.
+- [n8n](https://github.com/n8n-io/n8n): Fair-code workflow automation platform with native AI capabilities.
+- [open-design](https://github.com/nexu-io/open-design): Local-first design plugin, an open-source alternative to Claude Design, with a DeepSeek harness.
+- [orca](https://github.com/stablyai/orca): ADE (Agent Development Environment) for running a fleet of coding agents in parallel.
+- [CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Instant, concurrent, secure, and lightweight sandbox for AI agents.
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp): Playwright's MCP (Model Context Protocol) server for browser automation by AI agents.
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Chrome DevTools as an MCP server for coding agents.
+- [openhuman](https://github.com/tinyhumansai/openhuman): Personal AI "superintelligence" with local memory and agent orchestration.
+- [browser-harness](https://github.com/browser-use/browser-harness): Self-correcting harness that lets LLMs complete tasks in a browser.
+- [ego-lite](https://github.com/citrolabs/ego-lite): The fastest browser for AI agents to run automation.
+- [livekit/agents](https://github.com/livekit/agents): Framework for building real-time AI voice agents.
+- [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): Full-stack AI red teaming platform to protect AI ecosystems.
+- [munder-difflin](https://github.com/chaitanyagiri/munder-difflin): Local multi-agent harness.
 
 ### Books
 
@@ -147,31 +147,31 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Google Bard](https://bard.google.com/)
 - [Writesonic](https://writesonic.com/chat)
 - [Poe](https://poe.com/): GPT 4 and Claude
-- [Vercel AI Chatbot](https://github.com/vercel/chatbot): Chatbot de IA completo e hackeável em Next.js, construído pela Vercel.
+- [Vercel AI Chatbot](https://github.com/vercel/chatbot): Full-featured, hackable AI chatbot in Next.js, built by Vercel.
 
 ### Coding Agents
 
-- [Claude Code](https://github.com/anthropics/claude-code): Agente de codificação agêntico que roda no terminal.
-- [Codex](https://github.com/openai/codex): Agente de codificação leve para terminal.
-- [pi](https://github.com/earendil-works/pi): Toolkit de agente de IA: API unificada de LLM, agent loop, TUI, CLI de coding agent.
-- [screenshot-to-code](https://github.com/abi/screenshot-to-code): Converte um screenshot em código limpo (HTML/Tailwind/React/Vue).
-- [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent com a IDE embutida.
+- [Claude Code](https://github.com/anthropics/claude-code): Agentic coding agent that runs in the terminal.
+- [Codex](https://github.com/openai/codex): Lightweight coding agent for the terminal.
+- [pi](https://github.com/earendil-works/pi): AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.
+- [screenshot-to-code](https://github.com/abi/screenshot-to-code): Converts a screenshot into clean code (HTML/Tailwind/React/Vue).
+- [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with a built-in IDE.
 
 ### Copywriting
 
 - [Copy.ai](https://www.copy.ai/)
 - [Jasper.ai](https://www.jasper.ai/)
 - [Jenni](https://jenni.ai/): Write blogs & articles faster with the help of AI. Discover and write about relevant research. Fanfiction or the next Tolkein? Jenni can help. Write your next compelling speech in less time.
-- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Toolkit open-source de AEO & GEO (Generative Engine Optimization) para auditar conteúdo.
-- [social-media-skills](https://github.com/charlie947/social-media-skills): Skills de IA para o Claude criar e distribuir conteúdo de redes sociais com voz unificada.
+- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Open-source AEO & GEO (Generative Engine Optimization) toolkit for auditing content.
+- [social-media-skills](https://github.com/charlie947/social-media-skills): AI skills for Claude to create and distribute social media content with a unified voice.
 
 ### Document analysis
 
 - [Doclime](https://doclime.com/): Import your PDF; Get answers instantly. Say goodbye to manual document search and get answers within seconds.
 - [ChatPDF](https://www.chatpdf.com/): Enhance your learning experience with ChatPDF. Comprehend textbooks, handouts, and presentations effortlessly. Don't spend hours flipping through research papers and academic articles.
-- [MarkItDown](https://github.com/microsoft/markitdown): Ferramenta Python para converter arquivos e documentos do office em Markdown, útil para preparar dados para LLMs.
-- [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): Modelo de OCR para parsing de documentos longos em one-shot.
-- [Crawlee](https://github.com/apify/crawlee): Biblioteca de web scraping e automação de browser para extrair dados voltados a IA, LLMs e RAG.
+- [MarkItDown](https://github.com/microsoft/markitdown): Python tool to convert files and Office documents to Markdown, useful for preparing data for LLMs.
+- [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): OCR model for one-shot parsing of long documents.
+- [Crawlee](https://github.com/apify/crawlee): Web scraping and browser automation library for extracting data for AI, LLMs, and RAG.
 
 ### Image Editing
 
@@ -185,29 +185,29 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [**Leonardo.ai**](https://leonardo.ai/): Create stunning game assets with AI.
 - [Scenario](https://www.scenario.com/): Create high-quality, style-consistent, proprietary assets for your games
 - [Lexica](https://lexica.art/): The Stable Diffusion search engine
-- [Comfy Pixelization](https://github.com/filipemeneses/comfy_pixelization): Node do ComfyUI para pixelizar imagens com IA.
-- [ComfyUI-PixelArt-Detector](https://github.com/dimtoneff/ComfyUI-PixelArt-Detector): Gera, reduz escala e restaura imagens de pixel art usando SDXL/Stable Diffusion.
-- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2): Engine e biblioteca de prompts industrial para GPT-Image2.
+- [Comfy Pixelization](https://github.com/filipemeneses/comfy_pixelization): ComfyUI node for pixelizing images with AI.
+- [ComfyUI-PixelArt-Detector](https://github.com/dimtoneff/ComfyUI-PixelArt-Detector): Generates, downscales, and restores pixel art images using SDXL/Stable Diffusion.
+- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2): Industrial-grade prompt engine and library for GPT-Image2.
 
 ### Knowledge & Memory
 
-- [GitNexus](https://github.com/abhigyanpatwari/GitNexus): Motor de inteligência de código zero-server que gera um grafo de conhecimento com Graph RAG.
-- [open-notebook](https://github.com/lfnovo/open-notebook): Implementação open source do Notebook LM, com mais flexibilidade.
-- [OpenViking](https://github.com/volcengine/OpenViking): Banco de contexto auto-evolutivo para agentes de IA (memória, RAG, skills).
-- [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory): Hub de memória para agentes de IA, transformando conversas e código em ativos reutilizáveis.
-- [ai-second-brain](https://github.com/charlie947/ai-second-brain): Constrói um "segundo cérebro" de IA pesquisável a partir do histórico do ChatGPT, Claude e pesquisas.
-- [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Memória persistente para o Claude Code e outros agentes de CLI, guardada como markdown em um vault do Obsidian.
-- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Segundo cérebro auto-organizável para Obsidian + Claude Code.
+- [GitNexus](https://github.com/abhigyanpatwari/GitNexus): Zero-server code intelligence engine that generates a knowledge graph with Graph RAG.
+- [open-notebook](https://github.com/lfnovo/open-notebook): Open source implementation of Notebook LM, with more flexibility.
+- [OpenViking](https://github.com/volcengine/OpenViking): Self-evolving context store for AI agents (memory, RAG, skills).
+- [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory): Memory hub for AI agents, turning conversations and code into reusable assets.
+- [ai-second-brain](https://github.com/charlie947/ai-second-brain): Builds a searchable AI "second brain" from your ChatGPT, Claude, and research history.
+- [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Persistent memory for Claude Code and other CLI agents, stored as markdown in an Obsidian vault.
+- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Self-organizing second brain for Obsidian + Claude Code.
 
 ### LLM Infrastructure
 
-- [OpenRouter](https://openrouter.ai/): Gateway unificado com um único endpoint e API compatível com OpenAI para acessar centenas de LLMs de diferentes provedores.
-- [OmniRoute](https://github.com/diegosouzapw/OmniRoute): Gateway de IA gratuito: um endpoint para 350+ provedores e 1200+ modelos.
-- [airllm](https://github.com/lyogavin/airllm): Inferência de LLMs de 70B em uma única GPU de 4GB.
-- [Modular](https://github.com/modular/modular): Plataforma Modular (MAX & Mojo) para rodar modelos de IA.
-- [freellmapi](https://github.com/tashfeenahmed/freellmapi): Gateway com 34 provedores de LLM gratuitos atrás de um único endpoint.
-- [omlx](https://github.com/jundot/omlx): Servidor de inferência LLM com batching contínuo para Apple Silicon.
-- [needle](https://github.com/cactus-compute/needle): Modelo de fundação de 14MB para dispositivos pequenos (celulares, wearables).
+- [OpenRouter](https://openrouter.ai/): Unified gateway with a single endpoint and an OpenAI-compatible API to access hundreds of LLMs from different providers.
+- [OmniRoute](https://github.com/diegosouzapw/OmniRoute): Free AI gateway: one endpoint for 350+ providers and 1200+ models.
+- [airllm](https://github.com/lyogavin/airllm): 70B LLM inference on a single 4GB GPU.
+- [Modular](https://github.com/modular/modular): Modular platform (MAX & Mojo) for running AI models.
+- [freellmapi](https://github.com/tashfeenahmed/freellmapi): Gateway with 34 free LLM providers behind a single endpoint.
+- [omlx](https://github.com/jundot/omlx): LLM inference server with continuous batching for Apple Silicon.
+- [needle](https://github.com/cactus-compute/needle): 14MB foundation model for small devices (phones, wearables).
 
 ### Meetings
 
@@ -222,16 +222,16 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 - [Timely](https://timelyapp.com/): Say hello to automatic time tracking Timely automates company time tracking, so you and your team can focus on the work that matters
 - [Notion.ai](https://www.notion.so/help/guides/using-notion-ai)
-- [PostHog](https://github.com/PostHog/posthog): Plataforma líder para produtos autoguiados, com observabilidade de IA, analytics e mais.
-- [career-ops](https://github.com/santifer/career-ops): Busca de emprego open-source com IA: varre portais de vagas e avalia anúncios em relatórios estruturados.
-- [ai-job-search](https://github.com/MadsLorentzen/ai-job-search): Framework de busca de emprego construído sobre o Claude Code.
+- [PostHog](https://github.com/PostHog/posthog): Leading platform for self-serve products, with AI observability, analytics, and more.
+- [career-ops](https://github.com/santifer/career-ops): Open-source AI-powered job search: scans job boards and evaluates listings into structured reports.
+- [ai-job-search](https://github.com/MadsLorentzen/ai-job-search): Job search framework built on top of Claude Code.
 
 ### Research
 
 - [**Typeset**](https://typeset.io/?utm_source=Ads&utm_medium=Twitter&utm_campaign=Follow): Highlight confusing text, math, and tables to get a simple explanation; Ask follow-up questions and get instant answers; A new way to search and find relevant papers without specifying keywords
 - [**Scite**](https://scite.ai/): Ask a question, get an answer backed by real researchFind sources for claims made by language models like ChatGPTFind expert analyses and opinions on any topicFind if research has been supported or contrastedFind appropriate references and data when writing papersFind highly supported researchers in Parkinson's diseaseFind Key Opinion Leaders researching Bevacizumab
-- [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Transforma qualquer código em um grafo de conhecimento interativo que você pode explorar e pesquisar.
-- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 163 skills validadas para transformar qualquer agente em um "cientista de IA".
+- [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Turns any code into an interactive knowledge graph you can explore and search.
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 163 validated skills to turn any agent into an "AI scientist".
 
 ### Task performer
 
@@ -246,77 +246,77 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 
 - [Sonix.ai](https://sonix.ai/): Automatic transcription software
 - [Whisper](https://github.com/ggerganov/whisper.cpp): High-performance inference of OpenAI's Whisper automatic speech recognition (ASR) model
-- [anime-upscaling](https://github.com/IvanMicai/anime-upscaling): Web UI e API self-hosted para upscaling de vídeo em massa, interpolação de frames e re-encode com IA.
+- [anime-upscaling](https://github.com/IvanMicai/anime-upscaling): Self-hosted web UI and API for bulk video upscaling, frame interpolation, and AI re-encoding.
 
 ### Video generator
 
 - [Synthesia](https://www.synthesia.io/)
-- [Hyperframes](https://github.com/heygen-com/hyperframes): Escreva HTML, renderize vídeo — feito para agentes de IA.
-- [OpenMontage](https://github.com/calesthio/OpenMontage): Primeiro sistema open-source de produção de vídeo agêntica do mundo.
-- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): Gera vídeos curtos em alta definição com IA a partir de um tema ou palavra-chave.
+- [Hyperframes](https://github.com/heygen-com/hyperframes): Write HTML, render video — built for AI agents.
+- [OpenMontage](https://github.com/calesthio/OpenMontage): World's first open-source agentic video production system.
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): Generates short, high-definition videos with AI from a topic or keyword.
 
 ## Agents
 
 ### Skills
 
-- [agent-skills](https://github.com/addyosmani/agent-skills): Skills de engenharia de nível produção para agentes de código de IA.
-- [superpowers](https://github.com/obra/superpowers): Framework de skills agênticas e metodologia de desenvolvimento de software.
-- [i-have-adhd](https://github.com/ayghri/i-have-adhd): Skill que impede o agente de enrolar antes de dar a resposta.
-- [ponytail](https://github.com/DietrichGebert/ponytail): Skill que faz o agente de IA pensar como o dev sênior mais preguiçoso da sala.
-- [spec-kit](https://github.com/github/spec-kit): Toolkit para começar com Spec-Driven Development, workflow comum ao trabalhar com agentes de código de IA.
-- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Coleção com 1000+ skills de agente compatíveis com Claude Code e outros.
-- [skills.sh](https://skills.sh): Diretório aberto de agent skills, onde é possível descobrir e instalar capacidades reutilizáveis para diversos coding agents.
-- [archify](https://github.com/tt-a1i/archify): Skill de agente para diagramas bonitos e verificáveis de arquitetura, workflow, sequência e fluxo de dados.
+- [agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
+- [superpowers](https://github.com/obra/superpowers): Framework of agentic skills and software development methodology.
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd): Skill that keeps the agent from stalling before giving its answer.
+- [ponytail](https://github.com/DietrichGebert/ponytail): Skill that makes the AI agent think like the laziest senior dev in the room.
+- [spec-kit](https://github.com/github/spec-kit): Toolkit to get started with Spec-Driven Development, a common workflow when working with AI coding agents.
+- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Collection of 1000+ agent skills compatible with Claude Code and others.
+- [skills.sh](https://skills.sh): Open directory of agent skills, where you can discover and install reusable capabilities for various coding agents.
+- [archify](https://github.com/tt-a1i/archify): Agent skill for polished, verifiable architecture, workflow, sequence, and data-flow diagrams.
 
 #### Game Development
 
-- [godogen](https://github.com/htdt/godogen): Desenvolvimento autônomo de jogos (Godot/Bevy/Babylon.js) com Claude Code e Codex.
-- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/): 68 skills de desenvolvimento de jogos para agentes de IA, com carregamento automático conforme a engine (Godot, Unity, Unreal etc.) e a tarefa.
+- [godogen](https://github.com/htdt/godogen): Autonomous game development (Godot/Bevy/Babylon.js) with Claude Code and Codex.
+- [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/): 68 game development skills for AI agents, auto-loading based on the engine (Godot, Unity, Unreal, etc.) and the task.
 
 #### Design
 
-- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Coleção de arquivos DESIGN.md de sistemas de design de marcas populares, para guiar agentes de código.
-- [design.md](https://github.com/google-labs-code/design.md): Especificação de formato para descrever uma identidade visual para agentes de código.
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Collection of DESIGN.md files from popular brand design systems, to guide coding agents.
+- [design.md](https://github.com/google-labs-code/design.md): Format specification for describing a visual identity for coding agents.
 
 ### Claude Code
 
 #### Skills
 
-- [life-automation-skills](https://github.com/charlie947/life-automation-skills): 12 skills de agente Claude + um setup inicial para automatizar a administração da semana de trabalho.
-- [show-me](https://github.com/charlie947/show-me): Skill do Claude que mostra a resposta em vez de apenas descrevê-la.
-- [agent-harness-starter](https://github.com/charlie947/agent-harness-starter): Scaffold para montar um agent harness no Claude Code ou Cowork.
-- [caveman](https://github.com/JuliusBrussee/caveman): Skill do Claude Code que reduz 65% dos tokens usados, falando de forma simplificada.
-- [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach): Ensina o usuário uma nova skill ou conceito ao longo de várias sessões, usando o diretório atual como workspace de ensino com estado.
-- [tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd): Test-driven development com ciclo red-green-refactor, construindo features ou corrigindo bugs uma fatia vertical por vez.
-- [code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review): Revisão do diff em dois eixos (padrões de código + fidelidade ao spec original), rodando sub-agentes em paralelo.
-- [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs): Loop disciplinado de diagnóstico para bugs difíceis: reproduzir → minimizar → hipotetizar → instrumentar → corrigir → teste de regressão.
-- [research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research): Investiga uma pergunta contra fontes primárias confiáveis e registra os achados como Markdown citado no repositório.
-- [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff): Compacta a conversa atual em um documento de handoff para outro agente continuar o trabalho.
-- [wizard](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard): Gera um wizard interativo em bash que guia um humano por passos que só ele pode executar (credenciais, infra, dashboards de terceiros).
-- [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents): Guia para escrever documentos voltados a agentes: skills, AGENTS.md/CLAUDE.md e qualquer doc referenciado por ponteiro.
-- [claude-code-best-practices](https://github.com/awattar/claude-code-best-practices): Boas práticas e exemplos de uso do Claude Code, a IA terminal-native da Anthropic.
-- [free-claude-code](https://github.com/Alishahryar1/free-claude-code): Usa Claude Code, Codex e outros de graça via terminal/IDE.
-- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Diretório oficial da Anthropic de plugins de qualidade para o Claude Code.
-- [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Transforma qualquer PDF de livro técnico em uma skill do Claude Code.
+- [life-automation-skills](https://github.com/charlie947/life-automation-skills): 12 Claude agent skills plus an initial setup to automate managing your work week.
+- [show-me](https://github.com/charlie947/show-me): Claude skill that shows the answer instead of just describing it.
+- [agent-harness-starter](https://github.com/charlie947/agent-harness-starter): Scaffold for setting up an agent harness in Claude Code or Cowork.
+- [caveman](https://github.com/JuliusBrussee/caveman): Claude Code skill that cuts token usage by 65% by speaking in a simplified way.
+- [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach): Teaches the user a new skill or concept across multiple sessions, using the current directory as a stateful teaching workspace.
+- [tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd): Test-driven development with a red-green-refactor cycle, building features or fixing bugs one vertical slice at a time.
+- [code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review): Reviews the diff along two axes (code standards + fidelity to the original spec), running sub-agents in parallel.
+- [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs): Disciplined diagnosis loop for hard bugs: reproduce → minimize → hypothesize → instrument → fix → regression test.
+- [research](https://github.com/mattpocock/skills/tree/main/skills/engineering/research): Investigates a question against reliable primary sources and records findings as cited Markdown in the repository.
+- [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff): Compacts the current conversation into a handoff document for another agent to continue the work.
+- [wizard](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard): Generates an interactive bash wizard that guides a human through steps only they can perform (credentials, infra, third-party dashboards).
+- [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents): Guide for writing agent-facing documents: skills, AGENTS.md/CLAUDE.md, and any doc referenced by pointer.
+- [claude-code-best-practices](https://github.com/awattar/claude-code-best-practices): Best practices and usage examples for Claude Code, Anthropic's terminal-native AI.
+- [free-claude-code](https://github.com/Alishahryar1/free-claude-code): Use Claude Code, Codex, and others for free via terminal/IDE.
+- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Anthropic's official directory of quality plugins for Claude Code.
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turns any technical book PDF into a Claude Code skill.
 
 ##### Game Development
 
-- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos, com 49 agentes de IA e 72 skills de workflow.
+- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turns Claude Code into a full game development studio, with 49 AI agents and 72 workflow skills.
 
 ##### Security
 
-- [exposure-audit](https://github.com/charlie947/exposure-audit): Skill do Claude que audita sua própria configuração e aponta chaves de API expostas.
-- [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 skills de cibersegurança estruturadas para agentes de IA.
+- [exposure-audit](https://github.com/charlie947/exposure-audit): Claude skill that audits its own configuration and flags exposed API keys.
+- [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 structured cybersecurity skills for AI agents.
 
 ### Cursor
 
 #### Skills
 
-- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): Arquivos de configuração que melhoram a experiência do editor Cursor AI com regras e comportamentos customizados.
-- [cursor/plugins](https://github.com/cursor/plugins): Especificação e plugins oficiais do editor Cursor.
+- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): Configuration files that improve the Cursor AI editor experience with custom rules and behaviors.
+- [cursor/plugins](https://github.com/cursor/plugins): Official specification and plugins for the Cursor editor.
 
 ### Copilot
 
 #### Skills
 
-- [awesome-copilot](https://github.com/github/awesome-copilot): Instruções, agentes e skills contribuídos pela comunidade para aproveitar melhor o GitHub Copilot.
+- [awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, and skills to get more out of GitHub Copilot.
