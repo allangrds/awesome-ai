@@ -198,6 +198,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [ai-second-brain](https://github.com/charlie947/ai-second-brain): Builds a searchable AI "second brain" from your ChatGPT, Claude, and research history.
 - [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Persistent memory for Claude Code and other CLI agents, stored as markdown in an Obsidian vault.
 - [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Self-organizing second brain for Obsidian + Claude Code.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### LLM Infrastructure
 
