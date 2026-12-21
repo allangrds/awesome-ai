@@ -140,6 +140,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 ### Books
 
 - [Arvore.ai](https://arvore.ai/): A better way to read books and boost your career. The future of reading is here. Read smarter and learn more effectively with our AI-powered assistant.
+- [ImagineYourBook](https://www.imagineyourbook.com/): AI book drafting studio for full-length text books (5k to 120k words) with cover design, manuscript rewrite, series story bible, and Word/EPUB/Markdown export ($0 7-day trial with card, then $24.99/mo).
 
 ### Chatbot
 
