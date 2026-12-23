@@ -267,6 +267,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Collection of 1000+ agent skills compatible with Claude Code and others.
 - [skills.sh](https://skills.sh): Open directory of agent skills, where you can discover and install reusable capabilities for various coding agents.
 - [archify](https://github.com/tt-a1i/archify): Agent skill for polished, verifiable architecture, workflow, sequence, and data-flow diagrams.
+- [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com): 5 clinical Q&A, lab-interpretation (SI/mg-dL), nutrition/GLP-1, maternal/family wellness, and 8-language SEA Agent Skills backed by a 12-tool zero-auth Remote MCP (60 clinical calculators, 52 health quizzes, Zero-PHI educational reference).
 
 #### Game Development
 
