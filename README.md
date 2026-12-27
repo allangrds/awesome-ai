@@ -164,6 +164,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Jenni](https://jenni.ai/): Write blogs & articles faster with the help of AI. Discover and write about relevant research. Fanfiction or the next Tolkein? Jenni can help. Write your next compelling speech in less time.
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill): Open-source AEO & GEO (Generative Engine Optimization) toolkit for auditing content.
 - [social-media-skills](https://github.com/charlie947/social-media-skills): AI skills for Claude to create and distribute social media content with a unified voice.
+- [Sofia](https://www.sofia-post.com/en): Draft captions for several social networks from a photo shared in WhatsApp.
 
 ### Document analysis
 
