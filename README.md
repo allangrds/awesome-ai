@@ -147,7 +147,8 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [Google Bard](https://bard.google.com/)
 - [Writesonic](https://writesonic.com/chat)
 - [Poe](https://poe.com/): GPT 4 and Claude
-- [Vercel AI Chatbot](https://github.com/vercel/chatbot): Full-featured, hackable AI chatbot in Next.js, built by Vercel.
+- [Seb AI](https://sebaioffical.lovable.app): Free AI chat, no sign-up needed. Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API with tools and reasoning supported. All models trained by Seb AI Inc.
+-  [Vercel AI Chatbot](https://github.com/vercel/chatbot): Full-featured, hackable AI chatbot in Next.js, built by Vercel.
 
 ### Coding Agents
 
