@@ -232,6 +232,7 @@ Repository of AI tools, tutorials, videos, and articles focused on generative AI
 - [**Scite**](https://scite.ai/): Ask a question, get an answer backed by real researchFind sources for claims made by language models like ChatGPTFind expert analyses and opinions on any topicFind if research has been supported or contrastedFind appropriate references and data when writing papersFind highly supported researchers in Parkinson's diseaseFind Key Opinion Leaders researching Bevacizumab
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Turns any code into an interactive knowledge graph you can explore and search.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): 163 validated skills to turn any agent into an "AI scientist".
+- [Altworthy MCP](https://altworthy.com/agents): Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.
 
 ### Task performer
 
